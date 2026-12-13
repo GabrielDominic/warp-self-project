@@ -1,1 +1,1 @@
-# warp-self-project
+A messenger clone with real-time messaging using Pusher, Image uploads and message creation using Cloudinary, OAuth implementation, and active statuses using MongoDB as the database, hosted on Vercel.
